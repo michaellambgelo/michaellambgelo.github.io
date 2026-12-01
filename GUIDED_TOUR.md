@@ -143,7 +143,7 @@ Tags (2-5 per post):
 
    ```yaml
    - Ruby 3.1 with bundler caching (matches the deploy workflow)
-   - Dependency installation with Bundler 2.3.27 (the `BUNDLED WITH` version in `Gemfile.lock`)
+   - Dependency installation with Bundler 2.3.27 (the BUNDLED WITH version in Gemfile.lock)
    ```
 
 2. **Jekyll Build Verification**
