@@ -19,7 +19,7 @@ The content was generated using Claude Sonnet 4 and Windsurf Cascade and edited 
 - **Jekyll 4.x** - Static site generator with Ruby
 - **Pure CSS design system** - CSS custom properties in `css/theme.css` (tokens) and `css/gh-pages-blog.css` (components), with `prefers-color-scheme` support; no Bootstrap, no jQuery, no Font Awesome
 - **Self-hosted Inter** - Web font served from `font/inter/`
-- **Minimal JavaScript** - `js/grafana-faro.js` is the only script file loaded site-wide; the navbar toggle is a small inline script
+- **Minimal JavaScript** - `js/grafana-faro.js` is the only script file in the repo loaded site-wide (it pulls the Faro Web SDK and tracing bundles from unpkg at runtime); the navbar toggle is a small inline script
 - **GitHub Pages** - Hosting and deployment platform
 - **GitHub Actions** - CI/CD automation
 
@@ -238,7 +238,7 @@ chmod +x scripts/install-hooks.sh
 - **Static site generation** for fast loading
 - **CDN delivery** via GitHub Pages
 - **Responsive images** with proper sizing
-- **Small hand-written CSS** (four stylesheets, no framework) and a single site-wide script
+- **Small hand-written CSS** (four stylesheets, no framework) and a single site-wide script file in the repo (which loads the Faro bundles from unpkg)
 
 ### 6. Newsletter Integration
 
@@ -250,7 +250,7 @@ chmod +x scripts/install-hooks.sh
    - Redirects to the signup site at https://subscribe.michaellamb.dev
    - The navbar and footer Newsletter links point to the same signup site
 
-2. **Inline Newsletter Call-to-Action** (on the homepage and every post)
+2. **Inline Newsletter Call-to-Action** (on the homepage, the filter page, and every post)
    - Subscribe button linking to the signup site
    - Consistent branding
    - Non-intrusive placement
